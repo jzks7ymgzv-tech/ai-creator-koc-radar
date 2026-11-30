@@ -7328,10 +7328,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 490,
+    "related_posts": 491,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 490 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 491 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/jreuben11/llvm-ir-builder",
       "https://github.com/jreuben11/xla-serving",
@@ -12890,10 +12890,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 37,
+    "related_posts": 40,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 37 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 40 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/gamehack/mp-publisher",
       "https://github.com/gamehack/zhuozhengyuan",
@@ -18047,7 +18047,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:05+00:00",
-    "followers": 3549,
+    "followers": 3551,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18227,17 +18227,19 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 129,
+    "related_posts": 130,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 129 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 130 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/airingursb/miemie",
       "https://github.com/airingursb/bilibili-user",
       "https://github.com/airingursb/airingursb.github.io",
       "https://github.com/airingursb/bilibili-video",
       "https://github.com/airingursb/imooc-spider",
-      "https://github.com/airingursb/moneywise-website"
+      "https://github.com/airingursb/moneywise-website",
+      "https://github.com/airingursb/bilibili-report",
+      "https://github.com/airingursb/alice-cli"
     ],
     "contact_links": [
       "https://ursb.me"
@@ -22691,7 +22693,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:03+00:00",
-    "followers": 403,
+    "followers": 404,
     "follower_tier": ">=300",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -26098,7 +26100,8 @@
       "https://github.com/Steampunked-Ghoul/Steampunked-Ghoul"
     ],
     "contact_links": [
-      "Sign Ata For Art Requests \\\\ Gonna Edit This Later Im Really Lazy"
+      "Sign Ata For Art Requests \\\\ Gonna Edit This Later Im Really Lazy",
+      "Sign Ata For Art Requests \\\\ Discord = steampunked_ghoulz"
     ],
     "topics": [
       "ai",
@@ -28624,7 +28627,7 @@
     "source_url": "https://api.github.com/search/users?q=roblox+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:43+00:00",
-    "followers": 265,
+    "followers": 267,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -29080,16 +29083,17 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 30,
+    "related_posts": 31,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "公开仓库 30 个；最高仓库 Stars 3（GitHub 不公开播放量）",
+    "activity_feedback": "相关内容 31 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/roblo3x/smart-push-demo",
       "https://github.com/roblo3x/iconic-drills-pack",
       "https://github.com/roblo3x/referernce-agent",
       "https://github.com/roblo3x/rockindesigner.github.io",
-      "https://github.com/roblo3x/panoptikum-ar"
+      "https://github.com/roblo3x/panoptikum-ar",
+      "https://github.com/roblo3x/first-prototype-ai"
     ],
     "contact_links": [],
     "topics": [
@@ -29564,7 +29568,7 @@
     "source_url": "https://api.github.com/search/users?q=steam+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:56:03+00:00",
-    "followers": 131,
+    "followers": 132,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
