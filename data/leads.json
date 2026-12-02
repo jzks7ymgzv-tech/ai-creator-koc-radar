@@ -7151,10 +7151,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 403,
+    "related_posts": 404,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 403 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 404 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/freekrai/pglite",
       "https://github.com/freekrai/freekrai",
@@ -7162,7 +7162,8 @@
       "https://github.com/freekrai/getbutters-cli",
       "https://github.com/freekrai/remix-docs",
       "https://github.com/freekrai/rser.me",
-      "https://github.com/freekrai/react-quill"
+      "https://github.com/freekrai/react-quill",
+      "https://github.com/freekrai/void-board"
     ],
     "contact_links": [
       "https://rogerstringer.com"
@@ -7611,7 +7612,7 @@
     "source_url": "https://api.github.com/search/users?q=3d+ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:04:59+00:00",
-    "followers": 526,
+    "followers": 528,
     "follower_tier": ">=500",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -16308,7 +16309,7 @@
     "source_url": "https://api.github.com/search/users?q=steam+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:55+00:00",
-    "followers": 95,
+    "followers": 96,
     "follower_tier": "<100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18007,7 +18008,8 @@
       "https://github.com/ai-hpc/PrivacyProxy",
       "https://github.com/ai-hpc/IoT-For-Beginners",
       "https://github.com/ai-hpc/gittensor",
-      "https://github.com/ai-hpc/WeightSpaceProgramming"
+      "https://github.com/ai-hpc/WeightSpaceProgramming",
+      "https://github.com/ai-hpc/hermes-agent"
     ],
     "contact_links": [],
     "topics": [
@@ -22926,10 +22928,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 106,
+    "related_posts": 107,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 106 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 107 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/gamemaker1/diffusedit",
       "https://github.com/gamemaker1/activation-monitors",
@@ -29247,7 +29249,7 @@
     "source_url": "https://api.github.com/search/users?q=roblox+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:31+00:00",
-    "followers": 107,
+    "followers": 108,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
