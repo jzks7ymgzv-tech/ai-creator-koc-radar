@@ -6800,7 +6800,7 @@
     "source_url": "https://api.github.com/search/users?q=3d+ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:03+00:00",
-    "followers": 217,
+    "followers": 218,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -7733,16 +7733,18 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 1059,
+    "related_posts": 1061,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 1059 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 1061 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/U3DC/claude-desktop-zh-cn",
       "https://github.com/U3DC/ppt-master",
       "https://github.com/U3DC/MGS-ContextMenu",
       "https://github.com/U3DC/Unity-Winform-Solution",
-      "https://github.com/U3DC/DiPlay"
+      "https://github.com/U3DC/DiPlay",
+      "https://github.com/U3DC/opengame",
+      "https://github.com/U3DC/ohmygame"
     ],
     "contact_links": [
       "http://www.u3dc.com"
@@ -11941,7 +11943,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:31+00:00",
-    "followers": 2732,
+    "followers": 2733,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -12653,7 +12655,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:32+00:00",
-    "followers": 400,
+    "followers": 401,
     "follower_tier": ">=300",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -16255,10 +16257,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 146,
+    "related_posts": 147,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 146 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 147 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/SergeyMakeev/SlotMap",
       "https://github.com/SergeyMakeev/TalkToMe",
@@ -16323,7 +16325,8 @@
       "https://github.com/steam3d/MagicPodsLinux",
       "https://github.com/steam3d/MagicPodsDecky",
       "https://github.com/steam3d/MagicPodsCore",
-      "https://github.com/steam3d/MagicPodsPlasmoid"
+      "https://github.com/steam3d/MagicPodsPlasmoid",
+      "https://github.com/steam3d/docsify"
     ],
     "contact_links": [],
     "topics": [
@@ -22923,7 +22926,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:02+00:00",
-    "followers": 179,
+    "followers": 180,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -23047,7 +23050,8 @@
       "https://github.com/GamerCleanVic/c-lang",
       "https://github.com/GamerCleanVic/lnks_vagas",
       "https://github.com/GamerCleanVic/php-diario",
-      "https://github.com/GamerCleanVic/rust"
+      "https://github.com/GamerCleanVic/rust",
+      "https://github.com/GamerCleanVic/estudo-tech"
     ],
     "contact_links": [
       "https://inijs.itch.io/skilaum"
@@ -23094,10 +23098,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 88,
+    "related_posts": 89,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 88 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 89 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/GamerNoTitle/BiliLive-Utility",
       "https://github.com/GamerNoTitle/MHYY-AutoCheckin",
@@ -26091,7 +26095,7 @@
     "source_url": "https://api.github.com/search/users?q=steam+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-19T02:03:39+00:00",
-    "followers": 250,
+    "followers": 252,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -28746,10 +28750,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 192,
+    "related_posts": 193,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 192 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 193 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/eiei114/pi-model-fallback",
       "https://github.com/eiei114/pi-startup-picker",
