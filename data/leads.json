@@ -6686,7 +6686,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:02+00:00",
-    "followers": 10201,
+    "followers": 10203,
     "follower_tier": ">=10,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -6800,7 +6800,7 @@
     "source_url": "https://api.github.com/search/users?q=3d+ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:03+00:00",
-    "followers": 218,
+    "followers": 219,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -6977,16 +6977,17 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 43,
+    "related_posts": 44,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 43 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 44 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/Dene33/amazon-hidden-site-hunter",
       "https://github.com/Dene33/world-gpt",
       "https://github.com/Dene33/biocomputing",
       "https://github.com/Dene33/menlo-sdk",
-      "https://github.com/Dene33/video_to_bvh"
+      "https://github.com/Dene33/video_to_bvh",
+      "https://github.com/Dene33/muscle-generator"
     ],
     "contact_links": [
       "https://www.linkedin.com/in/denis-cera-497872108/"
@@ -7102,7 +7103,8 @@
       "https://github.com/falconsoft3d/local-project",
       "https://github.com/falconsoft3d/dmarlonstudio.com",
       "https://github.com/falconsoft3d/falcondatabase",
-      "https://github.com/falconsoft3d/Ingenieria-Civil-TI"
+      "https://github.com/falconsoft3d/Ingenieria-Civil-TI",
+      "https://github.com/falconsoft3d/OpenAttendify"
     ],
     "contact_links": [
       "http://marlonfalcon.com"
@@ -7329,10 +7331,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 492,
+    "related_posts": 493,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 492 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 493 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/jreuben11/llvm-ir-builder",
       "https://github.com/jreuben11/xla-serving",
@@ -11943,7 +11945,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:31+00:00",
-    "followers": 2733,
+    "followers": 2735,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -13075,7 +13077,8 @@
       "https://github.com/liam-middlebrook/Holo",
       "https://github.com/liam-middlebrook/nautical",
       "https://github.com/liam-middlebrook/opengl-water",
-      "https://github.com/liam-middlebrook/csh_ldap"
+      "https://github.com/liam-middlebrook/csh_ldap",
+      "https://github.com/liam-middlebrook/resume"
     ],
     "contact_links": [],
     "topics": [
@@ -18052,7 +18055,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:05+00:00",
-    "followers": 3552,
+    "followers": 3555,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18113,10 +18116,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 199,
+    "related_posts": 205,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 199 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 205 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/aidenybai/react-scan",
       "https://github.com/aidenybai/million",
@@ -22752,7 +22755,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:54:52+00:00",
-    "followers": 256,
+    "followers": 258,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -22816,10 +22819,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 98,
+    "related_posts": 99,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 98 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 99 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/gameknife/gkNextEngine",
       "https://github.com/gameknife/smdconv",
@@ -22926,7 +22929,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:02+00:00",
-    "followers": 180,
+    "followers": 182,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -23268,10 +23271,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 15308,
+    "related_posts": 15324,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 15308 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 15324 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/Hengle/Eglantine",
       "https://github.com/Hengle/Fyrox",
@@ -28750,10 +28753,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 193,
+    "related_posts": 195,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 193 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 195 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/eiei114/pi-model-fallback",
       "https://github.com/eiei114/pi-startup-picker",
@@ -28820,7 +28823,8 @@
       "https://github.com/itsfrank/VerilogANN",
       "https://github.com/itsfrank/frktest",
       "https://github.com/itsfrank/blanc",
-      "https://github.com/itsfrank/pm-toolkit"
+      "https://github.com/itsfrank/pm-toolkit",
+      "https://github.com/itsfrank/aoc-2026"
     ],
     "contact_links": [
       "francisobrien.com"
@@ -29091,17 +29095,18 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 31,
+    "related_posts": 32,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 31 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 32 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/roblo3x/smart-push-demo",
       "https://github.com/roblo3x/iconic-drills-pack",
       "https://github.com/roblo3x/referernce-agent",
       "https://github.com/roblo3x/rockindesigner.github.io",
       "https://github.com/roblo3x/panoptikum-ar",
-      "https://github.com/roblo3x/first-prototype-ai"
+      "https://github.com/roblo3x/first-prototype-ai",
+      "https://github.com/roblo3x/transfer-postcards"
     ],
     "contact_links": [],
     "topics": [
@@ -29253,7 +29258,7 @@
     "source_url": "https://api.github.com/search/users?q=roblox+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:31+00:00",
-    "followers": 108,
+    "followers": 109,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -31752,6 +31757,54 @@
     "weekly_post_frequency": 0.9,
     "avg_post_interval_days": 0.1,
     "last_post_age": "6小时前"
+  },
+  {
+    "platform": "GitHub",
+    "name": "combos",
+    "handle": "@combos",
+    "profile_url": "https://github.com/combos",
+    "bio": "combos；公开仓库 0 个",
+    "categories": [
+      "待确认方向"
+    ],
+    "score": 0,
+    "creator_type": "个人创作者",
+    "source_query": "combos",
+    "source_url": "https://api.github.com/search/users?q=combos+in%3Abio&per_page=30",
+    "contact_route": "先看主页和作品，再通过平台公开入口联系",
+    "captured_at": "2026-12-04T02:58:32+00:00",
+    "followers": 0,
+    "follower_tier": "<100",
+    "follower_verified": false,
+    "follower_verified_at": "",
+    "follower_source": "",
+    "related_posts": 0,
+    "min_views": null,
+    "activity_score": 0,
+    "activity_feedback": "公开仓库 0 个；最高仓库 Stars 0（GitHub 不公开播放量）",
+    "featured_work_urls": [],
+    "contact_links": [],
+    "topics": [
+      "combos"
+    ],
+    "verification_status": "API 已确认，内容门槛需人工复核",
+    "data_quality": "公开 API",
+    "last_post_at": "",
+    "hicreator_verified": false,
+    "hicreator_verified_at": "",
+    "hicreator_source": "",
+    "public_email": "",
+    "creator_location": "",
+    "hicreator_selected_posts": null,
+    "views_average": null,
+    "views_max": null,
+    "likes_average": null,
+    "reposts_average": null,
+    "engagement_rate": null,
+    "posts_30d": null,
+    "weekly_post_frequency": null,
+    "avg_post_interval_days": null,
+    "last_post_age": ""
   },
   {
     "platform": "GitHub",
