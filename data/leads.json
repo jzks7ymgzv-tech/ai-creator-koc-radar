@@ -4273,7 +4273,8 @@
       "https://github.com/ai20459999/MMDrawerController",
       "https://github.com/ai20459999/react-native",
       "https://github.com/ai20459999/kkndme_tianya",
-      "https://github.com/ai20459999/DocMason"
+      "https://github.com/ai20459999/DocMason",
+      "https://github.com/ai20459999/MessagePack-CSharp"
     ],
     "contact_links": [],
     "topics": [
@@ -6686,7 +6687,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:02+00:00",
-    "followers": 10203,
+    "followers": 10205,
     "follower_tier": ">=10,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -12241,15 +12242,15 @@
     "source_url": "https://api.github.com/search/users?q=ai+game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-11T04:05:34+00:00",
-    "followers": 45,
+    "followers": 46,
     "follower_tier": "<100",
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 37,
+    "related_posts": 38,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 37 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 38 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/AikoAii/Nuroneko",
       "https://github.com/AikoAii/horizon",
@@ -12257,7 +12258,8 @@
       "https://github.com/AikoAii/lightcraft",
       "https://github.com/AikoAii/NekoCurX",
       "https://github.com/AikoAii/cinnabar",
-      "https://github.com/AikoAii/LegendsOnLinux"
+      "https://github.com/AikoAii/LegendsOnLinux",
+      "https://github.com/AikoAii/chikopi"
     ],
     "contact_links": [],
     "topics": [
@@ -12315,7 +12317,10 @@
       "https://github.com/aillieo/RVO2-Unity",
       "https://github.com/aillieo/UnityLOS2D",
       "https://github.com/aillieo/UnityDynamicScrollView",
-      "https://github.com/aillieo/peeek"
+      "https://github.com/aillieo/peeek",
+      "https://github.com/aillieo/TMPSpriteAssetCreator",
+      "https://github.com/aillieo/UnitySDFImage",
+      "https://github.com/aillieo/EasyTimeSlicing"
     ],
     "contact_links": [
       "https://aillieo.cn/"
@@ -12553,7 +12558,8 @@
       "https://github.com/aitmouddarkhaoula/aitmouddarkhaoula.github.io",
       "https://github.com/aitmouddarkhaoula/-infinite-procedurally-generated-city",
       "https://github.com/aitmouddarkhaoula/leansoft",
-      "https://github.com/aitmouddarkhaoula/Animalfarm"
+      "https://github.com/aitmouddarkhaoula/Animalfarm",
+      "https://github.com/aitmouddarkhaoula/MessagePack-CSharp"
     ],
     "contact_links": [
       "aitmouddarkhaoula@gmail.com"
@@ -18055,7 +18061,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:05+00:00",
-    "followers": 3555,
+    "followers": 3558,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18111,7 +18117,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:10+00:00",
-    "followers": 5853,
+    "followers": 5854,
     "follower_tier": ">=5,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18345,7 +18351,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:12+00:00",
-    "followers": 245,
+    "followers": 246,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -18407,10 +18413,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 1616,
+    "related_posts": 1617,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 1616 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 1617 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/suissa/odysseus",
       "https://github.com/suissa/OaaS.Quest",
@@ -22760,10 +22766,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 412,
+    "related_posts": 414,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 412 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 414 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/gameblabla/pocketsnes-nspire",
       "https://github.com/gameblabla/gp32emu",
@@ -22929,7 +22935,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:02+00:00",
-    "followers": 182,
+    "followers": 183,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -26098,7 +26104,7 @@
     "source_url": "https://api.github.com/search/users?q=steam+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-19T02:03:39+00:00",
-    "followers": 252,
+    "followers": 254,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -29581,7 +29587,7 @@
     "source_url": "https://api.github.com/search/users?q=steam+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:56:03+00:00",
-    "followers": 132,
+    "followers": 133,
     "follower_tier": ">=100",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -31781,13 +31787,13 @@
     "related_posts": 0,
     "min_views": null,
     "activity_score": 0,
-    "activity_feedback": "公开仓库 0 个；最高仓库 Stars 0（GitHub 不公开播放量）",
+    "activity_feedback": "相关内容 0 条，未达 2 条；播放/浏览量待核验",
     "featured_work_urls": [],
     "contact_links": [],
     "topics": [
       "combos"
     ],
-    "verification_status": "API 已确认，内容门槛需人工复核",
+    "verification_status": "待核验粉丝量",
     "data_quality": "公开 API",
     "last_post_at": "",
     "hicreator_verified": false,
