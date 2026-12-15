@@ -6808,10 +6808,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 52,
+    "related_posts": 53,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 52 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 53 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/arturitu/the-delegation",
       "https://github.com/arturitu/ComfyUI-scene-camera-action",
@@ -7629,10 +7629,10 @@
     "follower_verified": false,
     "follower_verified_at": "",
     "follower_source": "",
-    "related_posts": 211,
+    "related_posts": 213,
     "min_views": null,
     "activity_score": 40,
-    "activity_feedback": "相关内容 211 条；播放/浏览量待核验",
+    "activity_feedback": "相关内容 213 条；播放/浏览量待核验",
     "featured_work_urls": [
       "https://github.com/neka-nat/freecad-mcp",
       "https://github.com/neka-nat/img-to-dxf-ai",
@@ -18134,7 +18134,7 @@
     "source_url": "https://api.github.com/search/users?q=ai+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-09T02:44:05+00:00",
-    "followers": 3565,
+    "followers": 3567,
     "follower_tier": ">=1,000",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -22780,7 +22780,7 @@
     "source_url": "https://api.github.com/search/users?q=game+in%3Abio&per_page=30",
     "contact_route": "先看主页和作品，再通过平台公开入口联系",
     "captured_at": "2026-11-13T01:55:03+00:00",
-    "followers": 408,
+    "followers": 409,
     "follower_tier": ">=300",
     "follower_verified": false,
     "follower_verified_at": "",
@@ -29731,7 +29731,8 @@
       "https://github.com/SteamAchievementNotifier/san_sanhelper.rs",
       "https://github.com/SteamAchievementNotifier/san_sanwatcher.rs",
       "https://github.com/SteamAchievementNotifier/san_steamworks.js",
-      "https://github.com/SteamAchievementNotifier/san_steamworks-rs"
+      "https://github.com/SteamAchievementNotifier/san_steamworks-rs",
+      "https://github.com/SteamAchievementNotifier/steamachievementnotifier.github.io"
     ],
     "contact_links": [
       "https://discord.gg/FxCFtpd3eu"
